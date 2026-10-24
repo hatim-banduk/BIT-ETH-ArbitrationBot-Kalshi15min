@@ -1360,7 +1360,4 @@ ETH Kalshi 15 min market:
 Kalshi: Price threshold: Yes | No
 
 
-
-
-
 '''

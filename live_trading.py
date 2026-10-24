@@ -50,7 +50,7 @@ ASSETS = ["BTC", "ETH"]
 TIME_DELAY = 15              # activation window in minutes (15 = whole market)
 ENTRY_RANGE = (0.80, 0.93)   # enter only when inverse pair sum is within [min, max]
 PAIR_EXIT = 0.70             # stop loss on locked pair sum
-ORDER_SIZE = 1               # contracts per leg per shot
+ORDER_SIZE = 2               # contracts per leg per shot
 SHOTS = 1                    # max pair entry shots per 15m market
 COOLDOWN_SEC = 60            # seconds between shots
 NO_ENTRY_MINUTES = 1         # last N minutes: no new entries; hold to resolution
@@ -70,13 +70,13 @@ ASSET_SERIES_MAP = {
     "BTC": "KXBTC15M", "ETH": "KXETH15M", "SOL": "KXSOL15M", "XRP": "KXXRP15M",
     "DOGE": "KXDOGE15M", "HYPE": "KXHYPE15M", "BNB": "KXBNB15M",
 }
-API_KEY_FILE = "reactions/apikey.json"
-PRIVATE_KEY_FILE = "reactions/privatekey.json"
+API_KEY_FILE = "live_reactions/apikey.json"
+PRIVATE_KEY_FILE = "live_reactions/privatekey.json"
 PAIR_EXIT_ORDER_PRICE = 0.01
 BEHAVIOR_LOOKBACK_MS = 10000
 BEHAVIOR_SIGN_EPS_BPS = 0.25
 BEHAVIOR_EMA_ALPHA = 0.22
-ENTRY_ORDER_PRICE = 1.00     # clamped to 0.99: buys cross the book and take the best ask
+ENTRY_ORDER_PRICE = 2.00     # clamped to 0.99: buys cross the book and take the best ask
 PARTIAL_ENTRY_RETRY_MAX = 3
 PARTIAL_ENTRY_RETRY_DELAY_MS = 1750
 STREAM_PRINT_INTERVAL_S = 5.0
