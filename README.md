@@ -21,5 +21,5 @@ also more profitable because it is more probable. In theory these two divergent 
 Current status: When put live, the bot was found to suffer from negligible slippage. However, data collection showed that almost all losses are accumulated during double wrong divergences, where
 large losses were accumulated. What we did not account for is that, the conditions for divergence are also the conditions for arbitrage. Most arbitrage shots were made between the 60-40 range, where
 the biggest arbitrage window is. Since the values are closer together, these conditions also are prime for divergence. We failed to account for the fact that while the marginal probability of divergence is
-20%, the conditional probability for divergence given an arbitrage window is apparently much higher than 30%. The strategy must be adjusted accordingly to return positive EV. Additionally, it is unclear to us
+20%, the conditional probability for divergence given an arbitrage window is apparently much higher. The strategy must be adjusted accordingly to return positive EV. Additionally, it is unclear to us
 why the double correct rate is lower than the double incorrect rate. Data analysis is in progress and changes should be made soon.
