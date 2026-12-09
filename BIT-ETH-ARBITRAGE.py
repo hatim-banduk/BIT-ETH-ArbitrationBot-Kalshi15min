@@ -6,11 +6,6 @@ Paper mode only: no orders are ever sent. The live-order / credential / signing
 stubs from the original were dropped because they were no-ops with
 enableLiveOrders := false.
 
-Things the original script used but did not define (Log, LogStream, HttpGet,
-GetKalshiPrice) are implemented here. GetKalshiPrice in particular is replaced
-by `fetch_underlying_price()` (Coinbase spot). Swap it for your own source if
-you have one; if you can return an "open15m" value, the behavior gate will use it.
-
 Stdlib only. Python 3.8+.
 """
 from __future__ import annotations
