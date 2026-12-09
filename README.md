@@ -1,6 +1,6 @@
-# DISCLAIMER: I am a Petroleum Engineering major. This is as much a learning project for me as it is a money project. Take all statements provided with a grain of salt.
+### DISCLAIMER: I am a Petroleum Engineering major. This is as much a learning project for me as it is a money project. Take all statements provided with a grain of salt.
 
-# DISCLAIMER: This project is not finished nor profitable. If you run this as is, you will slowly lose money
+### DISCLAIMER: This project is not finished nor profitable. If you run this as is, you will slowly lose money
 
 This will either serve as a documentation for the journey of a profitable trading bot or a cautionary tale- time will tell 
 
